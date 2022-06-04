@@ -5,10 +5,12 @@
 ### How the dataset should look like
 
 #### Split
-When processing a huge dataset, it is usually split into smaller parts that are saved to disk [...] to save computer memory. This also makes it easier to randomly shuffle data when training the model or subset it based on statistics calculated in each part (the model can overfit if it is trained on too much data with the same distribution properties, for example).
+
+When processing a huge dataset, it is usually split into smaller parts that are write to disk to save computer memory. This also makes it easier to randomly shuffle data when training the model or subset it based on statistics calculated in each part to keep a diverse dataset.
 
 #### Gridded
-The model used in this project is mainly based on [...].
+
+The model used in this project is mainly based on convolutional neural networks that process one or more images covering a certain geographical space. To avoid overlapping data that would lead to using the same region twice during training session, each sub-image is extracted from the main image based on a unique regular grid used for each different product.
 
 #### Padded
 
